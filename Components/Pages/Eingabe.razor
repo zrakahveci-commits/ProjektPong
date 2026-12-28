@@ -1,0 +1,24 @@
+﻿@page "/Eingabe"
+
+<PageTitle>Eingabe</PageTitle>
+
+<h1>Eingabe</h1>
+
+<p>Send a message here.</p>
+<InputText type="text" @bind-Value="@InputValue" class="form-control" />
+
+<button @onclick="EnterWords">Enter</button>
+
+
+@code {
+
+    private void EnterWords()
+    {
+        
+
+
+    }
+
+    private string InputValue { get; set; }
+
+}
